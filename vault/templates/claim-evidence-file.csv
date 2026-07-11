@@ -1,0 +1,3 @@
+claim,chapter,evidence_type,source_file,confidence,status
+"<your claim here>",Ch3,theory+case,03_Concepts/<concept>.md,medium,drafting
+"<measured result, e.g. method X reduces cost by N%>",Ch5,empirical,04_Empirical_Data/<package>/,medium,needs-verification

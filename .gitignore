@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# App internals (deps / build / secrets) — app/.gitignore also covers these,
+# but we list them at the root too for safety.
+app/node_modules/
+app/.next/
+app/.env
+app/.env.local
+app/.env*.local
+
+# --- Your research stays local ---------------------------------------------
+# The vault holds YOUR private research (notes, data, PDFs, profile).
+# By default it is NOT committed. The folder skeleton + reusable templates
+# ARE tracked so a fresh clone still has the right structure to fill in.
+vault/**
+!vault/**/
+!**/.gitkeep
+!vault/templates/**
+!vault/README.md

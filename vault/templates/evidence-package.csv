@@ -1,0 +1,5 @@
+metric,baseline,dfab,improvement,unit,source_file,calculation,data_type,confidence,note
+비용,100,88,12% 절감,index,견적서 A / 표준 일위대가,(100-88)/100,measured,중,
+공기,6,1,83% 단축,month,시공 일정표,(6-1)/6,measured,중,
+현장 인력,10,3,70% 감소,person,작업일보,(10-3)/10,estimate,낮음,
+오차율,,,추후 산정,mm,품질검사표,,pending,보완 필요,
