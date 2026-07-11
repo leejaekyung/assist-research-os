@@ -52,6 +52,9 @@ When you're done, click **연구 시작하기 → / Start**. You can revise ever
 
 ## What's inside
 
+> Full, per-feature walkthrough (how to use · what the AI does · where data is stored):
+> **[docs/GUIDE.md](docs/GUIDE.md)**.
+
 | Area | What it does |
 |---|---|
 | **Inbox** | Drop any file (PDF, doc, note) → AI classifies and files it into the vault |

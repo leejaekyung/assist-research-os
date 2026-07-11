@@ -19,7 +19,7 @@ export default async function ArtifactsPage() {
         <div>
           <h1 className="text-2xl font-semibold">Insight — 인사이트 인큐베이터</h1>
           <p className="text-sm text-[var(--muted)] mt-1">
-            사업·연구 인사이트를 기록하고, AI 어드바이저가 기존 지식의 갭·영향력에 비춰 유효성을 평가·발전시킵니다.
+            연구 인사이트를 기록하고, AI 어드바이저가 기존 지식의 갭·영향력에 비춰 유효성을 평가·발전시킵니다.
           </p>
         </div>
         <CreateButton kind="artifact" label="새 인사이트" routeBase="/artifacts" />
